@@ -1,0 +1,11 @@
+check,rows_or_value,fix_or_note
+raw_order_rows,340249.0,Starting rows in orders.csv
+raw_utc_timestamp_rows,102224.0,created_at strings ending in Z
+city_values_standardised,102359.0,Mapped known aliases to four canonical city names
+refund_rows_preserved_separately,10128.0,Negative refund rows linked to original order_id; not treated as delivered orders
+duplicate_order_rows_removed,3702.0,"One canonical row retained per order_id, after timestamp normalisation"
+test_order_rows_excluded_from_delivered_base,900.0,Excluded test orders
+non_delivered_non_test_rows_excluded,18666.0,Cancelled and refund rows are not delivered orders
+clean_delivered_orders,316981.0,"Final delivered, non-test, de-duplicated order rows"
+zero_order_enabled_store_nights,0.0,Store-nights with fixed cost but no delivered night orders
+fixed_cost_for_zero_order_store_nights_inr,0.0,Included in night contribution margin by allocating to city night orders

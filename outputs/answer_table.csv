@@ -1,0 +1,13 @@
+question,calculation_or_query_description,answer
+Q1,"Delivered, non-test, deduplicated orders across all dates",316981
+Q2,Net GMV by city since launch (GMV minus linked refunds),"[{'city': 'Bengaluru', 'net_gmv': 32115804.16}, {'city': 'Mumbai', 'net_gmv': 29155519.29}, {'city': 'Gurugram', 'net_gmv': 17012687.42}, {'city': 'Hyderabad', 'net_gmv': 16811756.28}]"
+Q3,Night delivered orders / all delivered orders since launch * 100,16.890390615106547
+Q4,Mean GMV by Night and Day since launch,"{'Day': 575.3007707278558, 'Night': 475.07597246361996}"
+Q5,Delivered within promised_minutes / delivered orders * 100,"{'Day': 66.58401612378188, 'Night': 80.31216985311659}"
+Q6,Mean contribution margin by Night and Day,"{'Day': 94.85220356551672, 'Night': -24.40152000817912}"
+Q7,City with lowest mean night contribution margin per order,"{'Hyderabad': -54.71840762695119, 'Gurugram': -53.519565794999046, 'Mumbai': -12.384455789590994, 'Bengaluru': -4.723854379344587}"
+Q8,Customers with >=2 night orders / customers with >=1 night order * 100,85.71587867975022
+Q9,Linked refunded GMV / GMV * 100 by Night and Day,"[{'period': 'Day', 'gmv': 83063651.18, 'refunded_gmv': 1523945.69, 'refund_rate_pct': 1.8346721680914193}, {'period': 'Night', 'gmv': 13940154.26, 'refunded_gmv': 384092.6, 'refund_rate_pct': 2.7552966261077803}]"
+Q10,Extra rows removed when retaining one row per order_id,3702
+Q11,Raw created_at strings ending in Z (UTC),102224
+Q12,Night orders per assigned user by group and free-delivery lift,"{'groups': [{'experiment_group': 'control', 'assigned_users': 20902, 'night_orders': 13589.0, 'night_orders_per_assigned_user': 0.6501291742416994, 'night_conversion': 0.2117500717634676, 'total_orders_per_assigned_user': 4.071428571428571, 'mean_customer_aov': 560.7463727832558, 'mean_customer_margin': 80.89176183081848}, {'experiment_group': 'free_delivery', 'assigned_users': 21098, 'night_orders': 15754.0, 'night_orders_per_assigned_user': 0.74670584889563, 'night_conversion': 0.21528106929566784, 'total_orders_per_assigned_user': 4.200635131292065, 'mean_customer_aov': 563.1214046760496, 'mean_customer_margin': 77.416405088751}], 'lift_pct': np.float64(14.85499781894516), 'difference_ci95': [np.float64(0.06743955519158289), np.float64(0.12627684288616578)], 'welch_p_value': np.float64(1.6609750493178342e-10)}"
